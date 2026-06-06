@@ -1,0 +1,17 @@
+{
+  "name": "excel-analysis-dashboard",
+  "version": "1.0.0",
+  "description": "Excel file analysis and dashboard generation",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "xlsx": "^0.18.5"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
